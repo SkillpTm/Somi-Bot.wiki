@@ -1,0 +1,3 @@
+This bot is completly open source. The implementation, @Somi#6418, on Discord is hosted by me (@skillp) the bot runs precisely this code and may be used in any way, as long as it does not violate Discord's terms of serivce or the laws of the United States of America and your respective country.
+
+If there is any issue regarding the specific implmentation mentioned above, you can contact me at somibot0309@gmail.com
