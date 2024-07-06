@@ -1,0 +1,3 @@
+This bot is completly open source. The implementation, @Somi#6418, on Discord is hosted by me (@skillp) the bot runs precisely this code. Data stored includes driectly submitted imformation such as reminders, keywords, custom commands, a location for weather, the message count on a server, the account name on https://www.last.fm and feedback submitted. This data gets removed as soon as you leave the associated server with Somi or all servers with her. 
+
+Additonally some data may be logged for identifing errors. This data does not get stored over long periods of time and can be deleted on request at somibot0309@gmail.com
