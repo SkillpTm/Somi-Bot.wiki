@@ -1,3 +1,22 @@
-This bot is completly open source. The implementation, @Somi#6418, on Discord is hosted by me (@skillp) the bot runs precisely this code. Data stored includes driectly submitted imformation such as reminders, keywords, custom commands, a location for weather, the message count on a server, the account name on https://www.last.fm and feedback submitted. This data gets removed as soon as you leave the associated server with Somi or all servers with her. 
+# Privacy Policy for Somi Discord Bot
+Somi is an open-source bot, and the implementation hosted under the account @Somi#6418 on Discord is managed by @skillp. The bot operates using the publicly available source code.
 
-Additonally some data may be logged for identifing errors. This data does not get stored over long periods of time and can be deleted on request at somibot0309@gmail.com
+## Data Collection and Usage
+Somi collects and stores data necessary to provide its functionality. This includes:
+* User-submitted data such as reminders, keywords, custom commands, and locations for weather updates.
+* Server-specific data such as message counts.
+* Account names for external services (e.g., https://www.last.fm/).
+* Feedback provided via the bot.
+### All stored data is removed:
+* When you leave the server associated with the data.
+* If you leave all servers where Somi is present.
+
+## Error Logging
+To identify and resolve errors, the bot may temporarily log additional data. This error-related data:
+* Is not stored for extended periods.
+* Can be deleted upon request.
+
+## Data Deletion Requests
+You may request the deletion of any data associated with you by contacting somibot0309@gmail.com.
+
+By using Somi, you acknowledge and agree to this data handling policy.
