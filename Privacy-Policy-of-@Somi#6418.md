@@ -7,9 +7,6 @@ Somi collects and stores data necessary to provide its functionality. This inclu
 * Server-specific data such as message counts.
 * Account names for external services (e.g., https://www.last.fm/).
 * Feedback provided via the bot.
-### All stored data is removed:
-* When you leave the server associated with the data.
-* If you leave all servers where Somi is present.
 
 ## Error Logging
 To identify and resolve errors, the bot may temporarily log additional data. This error-related data:
